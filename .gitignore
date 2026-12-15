@@ -1,0 +1,30 @@
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# CMake generated files
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Build outputs
+Debug/
+Release/
+x64/
+x86/
+*.exe
+*.dll
+*.obj
+*.pdb
+*.lib
+
+# vcpkg generated dependencies
+vcpkg_installed/
+
+# User-specific CMake presets
+CMakeUserPresets.json
